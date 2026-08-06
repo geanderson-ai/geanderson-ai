@@ -1,10 +1,10 @@
-# 👋 Olá, sou Geanderson!
+# 👋 Hi, I'm Geanderson!
 
 [![GitHub followers](https://img.shields.io/github/followers/geanderson-ai?label=Follow&style=social)](https://github.com/geanderson-ai)
 
-Desenvolvedor apaixonado por **IA**, **Machine Learning** e **Engenharia de Software**. Explorando o universo de agentes de IA, MLOps e aplicações inteligentes.
+Developer passionate about **AI**, **Machine Learning** and **Software Engineering**. Exploring the world of AI agents, MLOps and intelligent applications.
 
-## 🛠️ Tecnologias
+## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
@@ -18,7 +18,7 @@ Desenvolvedor apaixonado por **IA**, **Machine Learning** e **Engenharia de Soft
 
 ---
 
-## 🔥 Top Projetos de IA
+## 🔥 Top AI Projects
 
 <table>
 <tr>
@@ -26,14 +26,14 @@ Desenvolvedor apaixonado por **IA**, **Machine Learning** e **Engenharia de Soft
 
 ### 🧵 [Fabrick](https://github.com/geanderson-ai/fabrick)
 
-Framework para orquestração de agentes de IA com arquitetura modular e extensível.
+Framework for orchestrating AI agents with a modular and extensible architecture.
 
 </td>
 <td width="50%">
 
 ### 🛡️ [NGFW](https://github.com/geanderson-ai/ngfw)
 
-Next Generation Firewall com inteligência artificial para detecção de ameaças.
+Next Generation Firewall powered by artificial intelligence for threat detection.
 
 </td>
 </tr>
@@ -42,14 +42,14 @@ Next Generation Firewall com inteligência artificial para detecção de ameaça
 
 ### 🏗️ [Agent Builder Blueprint](https://github.com/geanderson-ai/agent-builder-blueprint)
 
-Blueprint completo para construção de agentes de IA escaláveis e production-ready.
+A complete blueprint for building scalable, production-ready AI agents.
 
 </td>
 <td width="50%">
 
 ### 🔀 [Semantic AI Router](https://github.com/geanderson-ai/semantic-ai-router)
 
-Roteador semântico inteligente para direcionamento dinâmico de requisições em sistemas de IA.
+Intelligent semantic router for dynamic request routing in AI systems.
 
 </td>
 </tr>
@@ -57,9 +57,9 @@ Roteador semântico inteligente para direcionamento dinâmico de requisições e
 
 ---
 
-## 🚀 Projetos em Destaque
+## 🚀 Featured Projects
 
-### 🤖 Inteligência Artificial & Agentes
+### 🤖 Artificial Intelligence & Agents
 
 <table>
 <tr>
@@ -67,16 +67,16 @@ Roteador semântico inteligente para direcionamento dinâmico de requisições e
 
 ### 🦀 [Hypercore Agents](https://github.com/geanderson-ai/hypercore-agents)
 
-**Runtime de agentes de IA em Rust** projetado para desenvolvedores que precisam de alta performance e excelente developer experience.
+**AI agent runtime written in Rust**, designed for developers who need high performance and a great developer experience.
 
 ![Rust](https://img.shields.io/badge/Rust-orange?logo=rust&logoColor=white)
 
 </td>
 <td width="50%">
 
-### 🧠 [Google ADK Agentes](https://github.com/geanderson-ai/google-adk-agentes)
+### 🧠 [Google ADK Agents](https://github.com/geanderson-ai/google-adk-agentes)
 
-Repositório aberto com conteúdo sobre **agentes de IA** usando o framework Google ADK.
+Open repository with content about **AI agents** built with the Google ADK framework.
 
 ![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
 
@@ -87,7 +87,7 @@ Repositório aberto com conteúdo sobre **agentes de IA** usando o framework Goo
 
 ### 🔮 [DeepAgents](https://github.com/geanderson-ai/DeepAgents)
 
-Exploração de **agentes de IA profundos** para tarefas complexas de inteligência artificial.
+Exploring **deep AI agents** for complex artificial intelligence tasks.
 
 ![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
 
@@ -96,7 +96,7 @@ Exploração de **agentes de IA profundos** para tarefas complexas de inteligên
 
 ### ⭐ [Awesome AI](https://github.com/geanderson-ai/awesome-ai)
 
-Curadoria de **projetos open source de IA generativa** para inspiração e aprendizado.
+A curated list of **open source generative AI projects** for inspiration and learning.
 
 ![Awesome](https://img.shields.io/badge/Awesome-list-green)
 
@@ -114,7 +114,7 @@ Curadoria de **projetos open source de IA generativa** para inspiração e apren
 
 ### 💬 [Talk with Data](https://github.com/geanderson-ai/talk-with-data-pdf-doc-csv)
 
-Converse com seus dados! Aplicação para **chat com documentos** PDF, DOC e CSV usando IA.
+Talk to your data! An app for **chatting with PDF, DOC and CSV documents** using AI.
 
 ![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
 
@@ -123,7 +123,7 @@ Converse com seus dados! Aplicação para **chat com documentos** PDF, DOC e CSV
 
 ### 📈 [MLOps Toolkit](https://github.com/geanderson-ai/mlopstoolkit)
 
-Toolkit completo para **MLOps** com notebooks e exemplos práticos.
+A complete **MLOps** toolkit with notebooks and hands-on examples.
 
 ![Jupyter](https://img.shields.io/badge/Jupyter-orange?logo=jupyter&logoColor=white)
 
@@ -134,7 +134,7 @@ Toolkit completo para **MLOps** com notebooks e exemplos práticos.
 
 ### 🎙️ [Image2Audio](https://github.com/geanderson-ai/image2audio)
 
-Conversão de **imagens em áudio** usando técnicas de IA e processamento de sinais.
+**Image-to-audio conversion** using AI and signal processing techniques.
 
 ![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
 
@@ -143,7 +143,7 @@ Conversão de **imagens em áudio** usando técnicas de IA e processamento de si
 
 ### 🗣️ [NLP App](https://github.com/geanderson-ai/nlp)
 
-Aplicação de **Processamento de Linguagem Natural** para análise de texto.
+**Natural Language Processing** application for text analysis.
 
 ![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
 
@@ -153,7 +153,7 @@ Aplicação de **Processamento de Linguagem Natural** para análise de texto.
 
 ---
 
-### 🌐 Web Apps & Aplicações
+### 🌐 Web Apps & Applications
 
 <table>
 <tr>
@@ -161,7 +161,7 @@ Aplicação de **Processamento de Linguagem Natural** para análise de texto.
 
 ### 🖥️ [ML WebApps](https://github.com/geanderson-ai/ml_webapps)
 
-**Machine Learning Web Apps** utilizando Python para deploy de modelos de ML.
+**Machine Learning web apps** built with Python for deploying ML models.
 
 ![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
 
@@ -170,7 +170,7 @@ Aplicação de **Processamento de Linguagem Natural** para análise de texto.
 
 ### 🏪 [ML Retail](https://github.com/geanderson-ai/machinelearning_retail)
 
-Aplicação de **Machine Learning para varejo** com análises e previsões.
+**Machine Learning for retail**, with analytics and forecasting.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=white)
 
@@ -181,7 +181,7 @@ Aplicação de **Machine Learning para varejo** com análises e previsões.
 
 ### 📚 [Mintlify Docs](https://github.com/geanderson-ai/mintlify-docs)
 
-Documentação técnica usando **Mintlify** para projetos de IA.
+Technical documentation for AI projects built with **Mintlify**.
 
 ![MDX](https://img.shields.io/badge/MDX-purple)
 
@@ -190,7 +190,7 @@ Documentação técnica usando **Mintlify** para projetos de IA.
 
 ### 🤖 [ML Apps](https://github.com/geanderson-ai/machine_learning_apps)
 
-Coleção de **projetos de Machine Learning** para diversas aplicações.
+A collection of **Machine Learning projects** for a variety of use cases.
 
 ![Jupyter](https://img.shields.io/badge/Jupyter-orange?logo=jupyter&logoColor=white)
 
@@ -200,7 +200,7 @@ Coleção de **projetos de Machine Learning** para diversas aplicações.
 
 ---
 
-### 🛠️ DevOps & Infraestrutura
+### 🛠️ DevOps & Infrastructure
 
 <table>
 <tr>
@@ -208,7 +208,7 @@ Coleção de **projetos de Machine Learning** para diversas aplicações.
 
 ### ☸️ [FastAPI Kubernetes](https://github.com/geanderson-ai/fastapikubernetes)
 
-Deploy de aplicações **FastAPI no Kubernetes** com exemplos práticos.
+Deploying **FastAPI applications on Kubernetes**, with practical examples.
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-blue?logo=kubernetes&logoColor=white)
 
@@ -217,7 +217,7 @@ Deploy de aplicações **FastAPI no Kubernetes** com exemplos práticos.
 
 ### 🔄 [DevOps Challenge](https://github.com/geanderson-ai/devops-challenge)
 
-Desafios e soluções de **DevOps** para prática e aprendizado.
+**DevOps** challenges and solutions for practice and learning.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=white)
 
@@ -228,7 +228,7 @@ Desafios e soluções de **DevOps** para prática e aprendizado.
 
 ### 🤖 [Robotics Software Engineer](https://github.com/geanderson-ai/robotics-software-engineer)
 
-Projetos de **engenharia de software para robótica**.
+**Software engineering projects for robotics**.
 
 ![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
 
@@ -237,7 +237,7 @@ Projetos de **engenharia de software para robótica**.
 
 ### 📡 [SDR AI Engineering](https://github.com/geanderson-ai/sdr-ai-engineering)
 
-Engenharia de **SDR (Software Defined Radio)** com IA.
+**SDR (Software Defined Radio)** engineering powered by AI.
 
 ![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
 
@@ -247,36 +247,36 @@ Engenharia de **SDR (Software Defined Radio)** com IA.
 
 ---
 
-## 📁 Outros Projetos
+## 📁 Other Projects
 
-### 📚 Documentação & Estudos
+### 📚 Documentation & Studies
 
-- 📖 [**docs**](https://github.com/geanderson-ai/docs) - Documentação e materiais de estudo
-- 📝 [**mintlify-docs**](https://github.com/geanderson-ai/mintlify-docs) - Documentação técnica com Mintlify
-- 🎓 [**Data-Science-for-Marketing-Analytics**](https://github.com/geanderson-ai/Data-Science-for-Marketing-Analytics) - Analytics de marketing com Python
+- 📖 [**docs**](https://github.com/geanderson-ai/docs) - Documentation and study materials
+- 📝 [**mintlify-docs**](https://github.com/geanderson-ai/mintlify-docs) - Technical documentation with Mintlify
+- 🎓 [**Data-Science-for-Marketing-Analytics**](https://github.com/geanderson-ai/Data-Science-for-Marketing-Analytics) - Marketing analytics with Python
 
-### 🧪 Projetos Experimentais
+### 🧪 Experimental Projects
 
-- 🏭 [**machine_learning_industry**](https://github.com/geanderson-ai/machine_learning_industry) - ML para aplicações industriais
-- 🦎 [**Kambara**](https://github.com/geanderson-ai/Kambara) - Projeto experimental em Python
-- ⚡ [**sb1-vduh76**](https://github.com/geanderson-ai/sb1-vduh76) - Projeto StackBlitz experimental
-- ⚖️ [**ErgaOmnes-GPT**](https://github.com/geanderson-ai/ErgaOmnes-GPT) - Exploração de GPT para análise jurídica
+- 🏭 [**machine_learning_industry**](https://github.com/geanderson-ai/machine_learning_industry) - ML for industrial applications
+- 🦎 [**Kambara**](https://github.com/geanderson-ai/Kambara) - Experimental project in Python
+- ⚡ [**sb1-vduh76**](https://github.com/geanderson-ai/sb1-vduh76) - Experimental StackBlitz project
+- ⚖️ [**ErgaOmnes-GPT**](https://github.com/geanderson-ai/ErgaOmnes-GPT) - Exploring GPT for legal analysis
 
 ### 🔧 DevOps & CI/CD
 
-- 🚀 [**starter-beta-test**](https://github.com/geanderson-ai/starter-beta-test) - Testes beta com Terraform/HCL
-- 🏗️ [**starter-build-test**](https://github.com/geanderson-ai/starter-build-test) - Pipeline de build e testes
-- 🔄 [**CICD_Evaluation**](https://github.com/geanderson-ai/CICD_Evaluation) - Avaliação de ferramentas CI/CD
+- 🚀 [**starter-beta-test**](https://github.com/geanderson-ai/starter-beta-test) - Beta testing with Terraform/HCL
+- 🏗️ [**starter-build-test**](https://github.com/geanderson-ai/starter-build-test) - Build and test pipeline
+- 🔄 [**CICD_Evaluation**](https://github.com/geanderson-ai/CICD_Evaluation) - CI/CD tooling evaluation
 
-### 📦 Forks & Contribuições
+### 📦 Forks & Contributions
 
-- 🆚 [**newshiny-vscodium**](https://github.com/geanderson-ai/newshiny-vscodium) - VS Code sem telemetria Microsoft
-- 📡 [**evolution-api**](https://github.com/geanderson-ai/evolution-api) - API de integração WhatsApp
-- 🎙️ [**livekit-assistant**](https://github.com/geanderson-ai/livekit-assistant) - Assistente de voz com LiveKit
+- 🆚 [**newshiny-vscodium**](https://github.com/geanderson-ai/newshiny-vscodium) - VS Code without Microsoft telemetry
+- 📡 [**evolution-api**](https://github.com/geanderson-ai/evolution-api) - WhatsApp integration API
+- 🎙️ [**livekit-assistant**](https://github.com/geanderson-ai/livekit-assistant) - Voice assistant built with LiveKit
 
 ---
 
-## 📊 Estatísticas
+## 📊 Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=geanderson-ai&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
@@ -288,7 +288,7 @@ Engenharia de **SDR (Software Defined Radio)** com IA.
 
 ---
 
-## 📫 Contato
+## 📫 Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-geanderson--ai-black?logo=github)](https://github.com/geanderson-ai)
 
