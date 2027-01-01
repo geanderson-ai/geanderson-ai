@@ -22,6 +22,19 @@ Developer passionate about **AI**, **Machine Learning** and **Software Engineeri
 
 <table>
 <tr>
+<td colspan="2">
+
+### 🧠 [Small Giants](https://github.com/geanderson-ai/small-giants)
+
+**Enterprise-ready TypeScript framework for Small Language Models (SLMs)** with hexagonal architecture, hybrid blocks (`ShortConv`, `GQA`, `Partial RoPE`, Sliding Window Attention), hardware-adaptive **CUDA 12** (FP16/BF16 Tensor Cores), C++/OpenMP, WebGPU, streaming binary checkpoints (`SGCK` v2), and Hugging Face `tokenizer.json` support.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA_12-76B900?logo=nvidia&logoColor=white)
+![WebGPU](https://img.shields.io/badge/WebGPU-005A9C)
+
+</td>
+</tr>
+<tr>
 <td width="50%">
 
 ### 🧵 [Fabrick](https://github.com/geanderson-ai/fabrick)
